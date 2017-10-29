@@ -7,7 +7,7 @@ sudo apt install docker.io<br />
 ------------------------------------------------------------------------------/<br />
 service docker start<br />
 docker<br />
-------------------------------------------------------------------------------/
+------------------------------------------------------------------------------/<br />
 then download busybox-image.tar<br />
 sudo docker load -i busybox-image.tar<br />
 sudo docker run -it busybox:latest<br />
