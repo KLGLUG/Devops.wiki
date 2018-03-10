@@ -1,11 +1,13 @@
-Docker Commands:
-Installation:-
+<b>Docker Commands:</b>
+<b>Installation:-</b>
 -------------
 
 sudo apt-cache search docker.io
 sudo apt install docker.io<br />
 For dabian if package is not aviliable then download a deb package from the net<br />
 ------------------------------------------------------------------------------/<br />
+<b>After Installation:-</b>
+------------------
 service docker start<br />
 docker<br />
 ------------------------------------------------------------------------------/<br />
