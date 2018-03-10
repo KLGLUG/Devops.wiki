@@ -1,5 +1,5 @@
-<b>Docker Commands:</b><br />
-<b>Installation:-</b><br />
+Docker Commands:
+Installation:-
 -------------
 
 sudo apt-cache search docker.io
