@@ -1,20 +1,27 @@
-Docker Commands:
-Installation:-
-For**Ubuntu**<br />
+Docker Commands:<br />
+Installation:-<br />
+For **Ubuntu**
 
-sudo apt-cache search docker.io
-sudo apt install docker.io<br />
-For Debian if package is not aviliable then download a deb package from the net<br />
+sudo apt-cache search docker.io 
+sudo apt install docker.io
 
-Getting started with Docker<br />
+For **Debian** if package is not available then 
+  * download a deb file from net 
+  * install it by typing dpkg -i file.deb<br />
+                   OR
+  * follow this process[this process](https://docs.docker.com/install/linux/docker-ce/debian/) <br />
 
-service docker start<br />
+**Getting started with Docker**<br />
 
-To see the version of the Docker<br />
+  * service docker start<br />
+
+To see the version of the Docker
   * docker --version<br />
-To see what are the images you have(image means the OS/application)<br />
-  * docker images<br />
-To use an image you can use:<br />
+
+To see what are the images you have(image means the OS/application)
+  * docker images<br /> 
+
+To use an image you can use:
   * docker pull image_name:latest (it will get the image from docker repository)<br />
   * sudo docker pull busybox:latest<br />
                      
