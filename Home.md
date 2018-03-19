@@ -1,20 +1,29 @@
 Docker Commands:
 Installation:-
--------------
+For**Ubuntu**<br />
 
 sudo apt-cache search docker.io
 sudo apt install docker.io<br />
-For dabian if package is not aviliable then download a deb package from the net<br />
-------------------------------------------------------------------------------/<br />
-<b>After Installation:-</b>
-------------------
+For Debian if package is not aviliable then download a deb package from the net<br />
+
+Getting started with Docker<br />
+
 service docker start<br />
-docker<br />
-------------------------------------------------------------------------------/<br />
-then download busybox-image.tar<br />
-sudo docker load -i busybox-image.tar<br />
-sudo docker run -it busybox:latest<br />
-sudo docker pull busybox:latest<br />
+
+To see the version of the Docker<br />
+  * docker --version<br />
+To see what are the images you have(image means the OS/application)<br />
+  * docker images<br />
+To use an image you can use:<br />
+  * docker pull image_name:latest (it will get the image from docker repository)<br />
+  * sudo docker pull busybox:latest<br />
+                     
+                         OR
+
+  * first download the required image to load assume busy-box like download busybox-image.tar<br />
+  * sudo docker load -i busybox-image.tar<br />
+  * sudo docker run -it busybox:latest<br />
+
 docker ps<br />
 docker start high_bartik<br />
 docker attach high_bartik<br />
