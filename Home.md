@@ -1,11 +1,10 @@
-Docker Commands:<br />
-Installation:-<br />
-For **Ubuntu**
+Docker Installation:-<br />
+ For **Ubuntu**
 
-sudo apt-cache search docker.io 
+sudo apt-cache search docker.io <br />
 sudo apt install docker.io
 
-For **Debian** if package is not available then 
+ For **Debian** if package is not available then 
   * download a deb file from net 
   * install it by typing dpkg -i file.deb<br />
                    OR
